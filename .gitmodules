@@ -1,0 +1,3 @@
+[submodule "diameter"]
+	path = diameter
+	url = https://github.com/mensonen/diameter.git
